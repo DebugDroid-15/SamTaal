@@ -1,0 +1,19 @@
+{
+  "name": "samtaal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample-accurate synchronized listening rooms",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names SERVER,CLIENT --prefix-colors yellow,blue \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "typecheck": "npm run typecheck --prefix server && npm run typecheck --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
