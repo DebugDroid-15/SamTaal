@@ -1,6 +1,6 @@
 "use client";
 
-import { AudioLines, Check, Copy, SlidersHorizontal, Wifi, WifiOff } from "lucide-react";
+import { Check, Copy, SlidersHorizontal, Wifi, WifiOff } from "lucide-react";
 import { useState } from "react";
 
 interface RoomHeaderProps {
@@ -35,9 +35,7 @@ export function RoomHeader({
       <div className="mx-auto flex max-w-[1500px] flex-col gap-4 px-4 py-4 sm:px-6 xl:flex-row xl:items-center xl:justify-between">
         <div className="flex flex-wrap items-center gap-3 sm:gap-5">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-400 text-slate-950">
-              <AudioLines size={20} strokeWidth={2.5} />
-            </span>
+            <img src="/logo.png" alt="SamTaal logo" className="h-9 w-9 object-contain" />
             <span className="text-lg font-semibold tracking-tight text-white">Samtaal</span>
           </div>
           <span className="hidden h-5 w-px bg-white/10 sm:block" />

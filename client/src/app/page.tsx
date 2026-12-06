@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, AudioLines, Check, Headphones, LoaderCircle, Radio, UsersRound, Waves } from "lucide-react";
+import { ArrowRight, Check, Headphones, LoaderCircle, Radio, UsersRound, Waves } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
 import type { AppSocket } from "../lib/socket";
@@ -65,9 +65,7 @@ export default function LandingPage() {
 
       <nav className="relative mx-auto flex max-w-7xl items-center justify-between px-5 py-6 sm:px-8">
         <div className="flex items-center gap-3">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400 text-slate-950 shadow-[0_8px_30px_rgba(251,191,36,.15)]">
-            <AudioLines size={22} strokeWidth={2.5} />
-          </span>
+          <img src="/logo.png" alt="SamTaal logo" className="h-10 w-10 object-contain" />
           <span className="text-xl font-semibold tracking-tight text-white">Samtaal</span>
         </div>
         <div className="flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.035] px-3.5 py-2 text-[11px] text-slate-400">
